@@ -11,13 +11,14 @@ const resources = {
         "projects": "Projects",
         "reviews": "Reviews",
         "contact": "Contact",
+        "careers": "Careers",
         "getQuote": "Get Free Quote"
       },
       "hero": {
         "badge": "Government Approved Solar EPC Company | Kota, Rajasthan",
-        "title1": "Reliable Solar Solutions",
-        "title2": "for Homes, Businesses & Farms",
-        "desc": "At Khushi Solar Panel, we help you reduce electricity costs through professional design, installation, and complete support for rooftop systems and agricultural pumps across Rajasthan.",
+        "title1": "Trusted Solar Panel",
+        "title2": "Installation Company in Kota, Rajasthan",
+        "desc": "Khushi Solar Panel is a government-approved solar EPC company providing rooftop solar installation, commercial solar systems, agricultural solar pumps, and complete PM Surya Ghar subsidy assistance across Rajasthan.",
         "quoteBtn": "Get Free Quote",
         "callBtn": "Call Now",
         "waBtn": "WhatsApp Us",
@@ -147,6 +148,15 @@ const resources = {
         "rights": "All rights reserved.",
         "privacy": "Privacy Policy",
         "terms": "Terms & Conditions"
+      },
+      "partners": {
+        "title": "Authorized Installation Partner"
+      },
+      "careers": {
+        "title1": "Join Our",
+        "title2": "Team",
+        "openings": "Current Openings",
+        "noOpenings": "There are no openings currently. Please check back later or send us your resume for future opportunities."
       }
     }
   },
@@ -159,13 +169,14 @@ const resources = {
         "projects": "प्रोजेक्ट्स",
         "reviews": "समीक्षाएं",
         "contact": "संपर्क करें",
+        "careers": "करियर",
         "getQuote": "मुफ्त कोटेशन प्राप्त करें"
       },
       "hero": {
         "badge": "सरकार द्वारा मान्यता प्राप्त सोलर EPC कंपनी | कोटा, राजस्थान",
-        "title1": "भरोसेमंद सोलर समाधान",
-        "title2": "घरों, व्यापार और खेतों के लिए",
-        "desc": "ख़ुशी सोलर पैनल में, हम पूरे राजस्थान में रूफटॉप सिस्टम और कृषि पंपों के लिए पेशेवर डिज़ाइन, स्थापना और पूर्ण समर्थन के माध्यम से बिजली की लागत को कम करने में आपकी सहायता करते हैं।",
+        "title1": "भरोसेमंद सोलर पैनल",
+        "title2": "इंस्टॉलेशन कंपनी कोटा, राजस्थान में",
+        "desc": "ख़ुशी सोलर पैनल एक सरकार द्वारा मान्यता प्राप्त सोलर EPC कंपनी है जो पूरे राजस्थान में रूफटॉप सोलर इंस्टॉलेशन, कमर्शियल सोलर सिस्टम, कृषि सोलर पंप और पीएम सूर्य घर सब्सिडी की पूरी सहायता प्रदान करती है।",
         "quoteBtn": "मुफ्त कोटेशन प्राप्त करें",
         "callBtn": "अभी कॉल करें",
         "waBtn": "हमें WhatsApp करें",
@@ -295,6 +306,15 @@ const resources = {
         "rights": "सर्वाधिकार सुरक्षित।",
         "privacy": "गोपनीयता नीति",
         "terms": "नियम और शर्तें"
+      },
+      "partners": {
+        "title": "अधिकृत इंस्टालेशन पार्टनर"
+      },
+      "careers": {
+        "title1": "हमारी टीम में",
+        "title2": "शामिल हों",
+        "openings": "वर्तमान रिक्तियां",
+        "noOpenings": "वर्तमान में कोई रिक्तियां नहीं हैं। कृपया बाद में देखें या भविष्य के अवसरों के लिए हमें अपना बायोडाटा भेजें।"
       }
     }
   }

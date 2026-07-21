@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 const Hero = () => {
   const { t } = useTranslation();
   return (
-    <section id="home" className="relative h-screen flex items-center justify-center pt-20">
+    <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 pb-16">
       <div className="absolute inset-0 z-0">
         <img
           src="/images/hero_solar.png"
@@ -87,7 +87,7 @@ const Hero = () => {
             t('hero.highlight2'),
             t('hero.highlight3')
           ].map((item, index) => (
-            <div key={index} className="glass-card py-4 px-6 text-center text-white border-white/10 bg-black/30">
+            <div key={index} className="glass-card py-4 px-6 text-center text-white border-white/20 bg-black/50 backdrop-blur-md rounded-xl shadow-lg">
               <h3 className="font-semibold text-lg">{item}</h3>
             </div>
           ))}

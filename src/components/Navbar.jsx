@@ -22,6 +22,7 @@ const Navbar = () => {
     { name: t('nav.services'), to: 'services' },
     { name: t('nav.projects'), to: 'projects' },
     { name: t('nav.reviews'), to: 'reviews' },
+    { name: t('nav.careers') || 'Careers', to: 'careers' },
     { name: t('nav.contact'), to: 'contact' },
   ];
 
@@ -32,7 +33,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
-        <div className="text-2xl font-bold text-primary-600 dark:text-primary-500 cursor-pointer">
+        <div className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-primary-600 dark:text-primary-500 cursor-pointer whitespace-nowrap shrink-0 overflow-hidden text-ellipsis max-w-[70%] md:max-w-none tracking-tight">
           Khushi Solar Panel
         </div>
 

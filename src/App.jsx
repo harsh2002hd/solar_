@@ -13,8 +13,10 @@ import PmSuryaGhar from './components/PmSuryaGhar';
 import Projects from './components/Projects';
 import Gallery from './components/Gallery';
 import CustomerReviews from './components/CustomerReviews';
+import Careers from './components/Careers';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import PartnerLogos from './components/PartnerLogos';
 
 function App() {
   const [darkMode, setDarkMode] = useState(false);
@@ -66,6 +68,7 @@ function App() {
 
       <main>
         <Hero />
+        <PartnerLogos />
         <AboutUs />
         <MissionVision />
         <Leadership />
@@ -76,6 +79,7 @@ function App() {
         <Projects />
         <Gallery />
         <CustomerReviews />
+        <Careers />
         <Contact />
       </main>
 
