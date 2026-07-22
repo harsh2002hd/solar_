@@ -41,12 +41,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 body {
   background-color: var(--color-gray-50);
   color: var(--color-gray-800);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 @media (prefers-color-scheme: dark) {
