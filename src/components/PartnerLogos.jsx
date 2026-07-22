@@ -34,15 +34,15 @@ const PartnerLogos = () => {
             {infinitePartners.map((partner, index) => (
               <div
                 key={index}
-                className="flex items-center justify-center space-x-3 w-48 md:w-56 h-20 bg-white dark:bg-gray-700 rounded-lg shadow-md border border-gray-100 dark:border-gray-600 mx-4 md:mx-6 shrink-0 px-4 transition-transform hover:scale-105"
+                className="flex items-center justify-center space-x-2 md:space-x-4 w-max min-w-[180px] md:min-w-[220px] h-16 md:h-20 bg-white dark:bg-gray-700 rounded-lg shadow-md border border-gray-100 dark:border-gray-600 mx-3 md:mx-6 shrink-0 px-4 md:px-6 transition-transform hover:scale-105"
               >
                 <img 
                   src={`/images/logos/${partner.id}.png`} 
                   alt={`${partner.name} logo`} 
-                  className="max-h-12 max-w-[80px] object-contain"
+                  className="max-h-10 md:max-h-12 max-w-[60px] md:max-w-[80px] object-contain"
                   onError={(e) => { e.target.style.display = 'none'; }}
                 />
-                <span className="font-bold text-gray-800 dark:text-gray-100 text-sm md:text-base leading-tight text-left">
+                <span className="font-bold text-gray-800 dark:text-gray-100 text-xs md:text-base leading-tight text-left">
                   {partner.name}
                 </span>
               </div>
